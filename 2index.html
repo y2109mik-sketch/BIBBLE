@@ -14,7 +14,7 @@
     }
 
     body{
-        background-color: #eafcff;
+        background-color: rgb(181, 244, 247);
         display: flex;
         justify-content: center;
         align-items: center;
@@ -23,15 +23,21 @@
 
     .container{
         width: 900px;
-        background-color: #dff9ff;
+        background-color:  rgb(181, 244, 247);
         padding: 30px;
         position: relative;
     }
 
     .home{
-        color: #4b006e;
-        font-size: 22px;
-        margin-bottom: 20px;
+        text-decoration: none;
+        color: black;
+        font-family: "Lateef", serif;
+        font-weight: 60;
+        font-style: normal;
+        font-size: 50px;
+        padding: 8px 20px;
+        background-color: rgb(255, 186, 240);
+        border-radius: 25px;
     }
 
     h1{
@@ -42,7 +48,7 @@
     }
 
     .login-box{
-        background-color: #e7c6ff;
+        background-color: rgb(255, 186, 240);;
         width: 80%;
         margin: auto;
         padding: 40px;
@@ -74,6 +80,7 @@
     }
 
     button{
+        list-style: none;
         width: 220px;
         height: 60px;
         border: none;
@@ -86,7 +93,7 @@
     .barra{
         width: 100%;
         height: 35px;
-        background-color: #7b1fa2;
+        background-color:  rgb(181, 244, 247);;
         margin-top: 50px;
     }
 
@@ -123,7 +130,12 @@
 
 <div class="container">
 
-    <div class="home">HOME</div>
+    <div class="home"> 
+        <li>
+            <a href="index.html">HOME</a>
+           
+        </li>
+    </div>
 
     <h1>FAÇA SEU LOGIN</h1>
 
@@ -136,7 +148,12 @@
         <input type="password">
 
         <div class="botoes">
-            <button>CADASTRAR</button>
+            <button>
+                <LI>
+                    <a href="3index.html">CADASTRAR</a>
+                </LI>
+            </button>
+            
             <button>LOGIN</button>
         </div>
 
